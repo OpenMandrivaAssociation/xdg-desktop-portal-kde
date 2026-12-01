@@ -19,6 +19,7 @@ Group: Graphical desktop/KDE
 BuildRequires: cmake(ECM)
 BuildRequires: cmake(KF6CoreAddons)
 BuildRequires: cmake(KF6I18n)
+BuildRequires: cmake(KF6IconThemes)
 BuildRequires: cmake(KF6KIO)
 BuildRequires: cmake(KF6Notifications)
 BuildRequires: cmake(Wayland) >= 5.90.0
